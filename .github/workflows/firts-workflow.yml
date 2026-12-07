@@ -11,3 +11,6 @@ jobs:
         steps:
             - name: "Bye"
               run: echo "Bye bye to github actions"
+
+            - name: "fail job intentionally"
+              run: exit 1
